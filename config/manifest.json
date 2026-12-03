@@ -1,0 +1,47 @@
+{
+  "assembly_version": 1,
+  "dataset_id": "eeAstVari1",
+  "scientific_name": "Asthenosoma varium",
+  "taxon_id": 2175310,
+  "busco_odb10_dataset_name": "metazoa",
+  "busco_odb12_dataset_name": "metazoa",
+  "ncbi_class": "Echinoidea",
+  "hic_motif": "GATC,GANTC,CTNAG,TTAA",
+  "mitochondrial_genetic_code_id": 9,
+  "mitohifi_reference_species": "Araeosoma owstoni",
+  "augustus_dataset_name": "tiberius_model_cfg:mammalia_nosofttmasking_v2.yaml",
+  "genetic_code_id": 1,
+  "assembly_id": "7c4156ad-69c4-46f2-a22c-7bf2cee22039",
+  "read_files": [
+    {
+      "name": "bpa-avid-pacbio-hifi-702633-m84073_261113_054228_s1",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2273/20261116_AVID_AGRF_CAGRF26040479_m84073_261113_054228_s1/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-702633-m84073_261113_054228_s1/resource/d7f48398de2c885d96adf249b5ca076c/download/702633_AVID_AGRF_m84073_261113_054228_s1.ccs.bam",
+          "md5sum": "d7f48398de2c885d96adf249b5ca076c"
+        }
+      ]
+    },
+    {
+      "name": "bpa-avid-illumina-shortread-668979-sc2248741-sc3",
+      "data_type": "Hi-C",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/illumina-shortread/BPAOPS-2218/20260917_AVID_BRF_WO31023_SC2248741-SC3/",
+      "r1": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-illumina-shortread-668979-sc2248741-sc3/resource/3dc12a70ee33b388b2d8cf32fb9cf323/download/668979_AVID_BRF_SC2248741-SC3_ATAGTGAC-TCGATACA_S1_L001_R1_001.fastq.gz",
+          "md5sum": "3dc12a70ee33b388b2d8cf32fb9cf323",
+          "lane_number": "L001"
+        }
+      ],
+      "r2": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-illumina-shortread-668979-sc2248741-sc3/resource/4c1f57a20b52890c924a98d731729f1c/download/668979_AVID_BRF_SC2248741-SC3_ATAGTGAC-TCGATACA_S1_L001_R2_001.fastq.gz",
+          "md5sum": "4c1f57a20b52890c924a98d731729f1c",
+          "lane_number": "L001"
+        }
+      ]
+    }
+  ]
+}

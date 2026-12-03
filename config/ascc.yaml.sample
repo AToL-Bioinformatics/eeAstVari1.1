@@ -1,0 +1,8 @@
+reads_path:
+  - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-702633-m84073_261113_054228_s1.fastq.gz
+reads_type: "hifi"
+reads_layout: "SINGLE"
+sample_id: "eeAstVari1"
+scientific_name: "Asthenosoma varium"
+busco_lineages: "metazoa_odb10"
+taxid: 2175310

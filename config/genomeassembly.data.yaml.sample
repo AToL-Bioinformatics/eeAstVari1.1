@@ -1,0 +1,9 @@
+
+- id: eeAstVari1
+  platform: illumina_hic
+  reads:
+    - ${PWD}/results/qc/reads/Hi-C/bpa-avid-illumina-shortread-668979-sc2248741-sc3.cram
+- id: eeAstVari1
+  platform: pacbio_hifi
+  reads:
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-702633-m84073_261113_054228_s1.fastq.gz
